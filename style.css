@@ -117,3 +117,4 @@ footer{background:var(--surface);border-top:1px solid var(--border);padding:40px
 .btn-line{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
 @media(max-width:760px){.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.shots figure{flex:0 0 62%;scroll-snap-align:start}.app-head h2{font-size:1.8rem}}
 .band-dark .btn-light{color:#1e2128}
+.hero-apps h1{max-width:820px}
